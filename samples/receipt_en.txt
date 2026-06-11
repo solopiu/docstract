@@ -1,0 +1,15 @@
+GREEN VALLEY MARKET
+12 Elm Street, Springfield
+
+Date: 2026-05-14  18:42
+--------------------------------
+Milk 1L            x2   1.20    2.40
+Bread              x1   2.10    2.10
+Olive Oil          x1   7.90    7.90
+Coffee Beans       x1   9.50    9.50
+--------------------------------
+Subtotal             € 21.90
+Tax 10%              € 2.19
+TOTAL                € 24.09
+Payment: CARD
+Thank you!

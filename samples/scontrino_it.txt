@@ -1,0 +1,14 @@
+SUPERMERCATO ROSSI
+Via Garibaldi 12, Rho (MI)
+
+Data: 14/05/2026  18:42
+--------------------------------
+Latte 1L           x2   1,20    2,40
+Pane               x1   2,10    2,10
+Olio EVO           x1   7,90    7,90
+--------------------------------
+Subtotale            € 12,40
+IVA 10%              € 1,24
+TOTALE               € 13,64
+Pagamento: CONTANTI
+Grazie e arrivederci!

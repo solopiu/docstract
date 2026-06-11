@@ -1,0 +1,42 @@
+# mise manages the toolchain (python, uv) and exposes every project task.
+# Run `mise tasks` to list everything available.
+
+[tools]
+python = "3.12"
+uv = "latest"
+
+[env]
+# Keep the virtualenv inside the project, created/managed by uv.
+UV_PROJECT_ENVIRONMENT = ".venv"
+
+[tasks.setup]
+description = "Create the virtualenv and install all dependencies (incl. macOS-only extras when on a Mac)"
+run = "uv sync --all-extras --group dev"
+
+[tasks.test]
+description = "Run the test suite (no model required — runs on any machine)"
+run = "uv run pytest -q"
+
+[tasks.lint]
+description = "Lint the codebase"
+run = "uv run ruff check src tests"
+
+[tasks.demo-offline]
+description = "Extract the bundled sample receipt with the rule-based baseline (no model, runs anywhere)"
+run = "uv run docstract extract samples/receipt_en.txt --schema receipt --extractor heuristic"
+
+[tasks.demo]
+description = "Extract the bundled sample receipt with a local LLM via MLX (Apple Silicon; downloads ~1.8 GB model on first run)"
+run = "uv run docstract extract samples/receipt_en.txt --schema receipt --extractor mlx"
+
+[tasks.demo-it]
+description = "Same demo on an Italian receipt"
+run = "uv run docstract extract samples/scontrino_it.txt --schema receipt --extractor mlx"
+
+[tasks.eval]
+description = "Run the synthetic evaluation with the rule-based baseline (runs anywhere)"
+run = "uv run docstract eval --n 25 --extractor heuristic"
+
+[tasks.eval-mlx]
+description = "Run the synthetic evaluation with the local LLM (Apple Silicon)"
+run = "uv run docstract eval --n 25 --extractor mlx"

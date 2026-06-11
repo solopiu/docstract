@@ -1,0 +1,21 @@
+FATTURA N. 2026/0042
+Data emissione: 03/06/2026
+Scadenza: 03/07/2026
+
+Fornitore:
+  STUDIO TECNICO VERDI SRL
+  Via Manzoni 5, Milano
+  P.IVA: IT01234567890
+
+Cliente:
+  ACME ITALIA SPA
+  Viale Europa 100, Rho (MI)
+  P.IVA: IT09876543210
+
+Descrizione                      Qta   Prezzo    Importo
+Consulenza data engineering       10   120,00   1.200,00
+Setup pipeline dati                1   800,00     800,00
+
+Imponibile:  € 2.000,00
+IVA 22%:     € 440,00
+TOTALE:      € 2.440,00
